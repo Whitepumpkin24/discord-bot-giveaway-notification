@@ -1,0 +1,18 @@
+{
+  "name": "freegames-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that posts daily free game giveaways from Steam, Epic, and GOG via the GamerPower API.",
+  "type": "commonjs",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  }
+}
